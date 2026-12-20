@@ -1,4 +1,4 @@
-namespace core;
+namespace datafile_dta_core;
 
 import std;
 

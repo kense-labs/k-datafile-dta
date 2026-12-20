@@ -1,7 +1,7 @@
 namespace datafile_dta;
 
 import std;
-import .internal.core;
+import .internal.datafile_dta_core;
 
 struct DtaTable {
     ok:      bool = false,
@@ -19,7 +19,7 @@ fn dta_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_table(tag: const u8[:], release: i64, k_vars: i64, n_obs: i64) -> DtaTable {
-    if !core::has_dta_tag(tag) {
+    if !datafile_dta_core::has_dta_tag(tag) {
         return DtaTable { ok: false, rc: 1, .. };
     }
     if release < 117 || release > 119 {
