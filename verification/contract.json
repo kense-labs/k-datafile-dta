@@ -1,0 +1,8 @@
+{
+  "scope": "Stata (.dta) 统计表格文件头解析，校验 <stata_dta> 根标签、发行版本 (117/118/119)、字节序与变量/观测数。",
+  "domain": "根标签、Stata 版本与变量观测数共 16 组 DTA 表格验证。",
+  "mutant": [
+    "    if release < 117 || release > 119 {",
+    "    if release < 100 || release > 119 {"
+  ]
+}
