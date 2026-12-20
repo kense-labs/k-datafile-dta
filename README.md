@@ -1,6 +1,6 @@
 # k-datafile-dta
 
-K1932 · 统计表格交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1932 · 统计表格交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Stata (.dta) 统计表格文件头解析，校验 <stata_dta> 根标签、发行版本 (117/118/119)、字节序与变量/观测数。
 
@@ -11,7 +11,7 @@ Stata (.dta) 统计表格文件头解析，校验 <stata_dta> 根标签、发行
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import datafile_dta;`：
 
 ```sh
-k add kense-labs/k-datafile-dta --version "^0.1.0"
+k add kense-labs/k-datafile-dta --version "^0.1.1"
 k lock
 k audit
 ```
