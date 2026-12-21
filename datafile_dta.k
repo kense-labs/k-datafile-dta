@@ -11,14 +11,14 @@ struct DtaTable {
     n_obs:   i64  = 0,
 }
 
-fn dta_diagnostic(rc: i64) -> const u8[:] {
+inline fn dta_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "missing_stata_dta_header"; }
     if rc == 2 { return "unsupported_dta_release"; }
     return "invalid_dta_dimensions";
 }
 
-fn read_table(tag: const u8[:], release: i64, k_vars: i64, n_obs: i64) -> DtaTable {
+inline fn read_table(tag: const u8[:], release: i64, k_vars: i64, n_obs: i64) -> DtaTable {
     if !datafile_dta_core::has_dta_tag(tag) {
         return DtaTable { ok: false, rc: 1, .. };
     }

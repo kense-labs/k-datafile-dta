@@ -2,7 +2,7 @@ namespace datafile_dta_core;
 
 import std;
 
-fn has_dta_tag(s: const u8[:]) -> bool {
+inline fn has_dta_tag(s: const u8[:]) -> bool {
     let t: const u8[:] = "<stata_dta>";
     if s.len < t.len { return false; }
     for i in 0..t.len {
